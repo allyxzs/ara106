@@ -1,0 +1,14 @@
+{
+  "comandos": [
+    "pwd",
+    "ls",
+    "cd documentos",
+    "cat receita-de-bolo.txt",
+    "grep cenoura receita-de-bolo.txt",
+    "cd ..",
+    "mkdir treino",
+    "echo meu primeiro arquivo > treino/ola.txt",
+    "cat treino/ola.txt",
+    "tree"
+  ]
+}
