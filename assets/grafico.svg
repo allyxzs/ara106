@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 474" role="img" aria-label="Comandos usados na demonstração">
+<rect width="920" height="474" rx="18" fill="#050805"/>
+<text x="36" y="46" font-family="Verdana, sans-serif" font-size="21" font-weight="bold" fill="#ecfccb">ARA 106 · Os primeiros comandos, em uso</text>
+<text x="36" y="72" font-family="Verdana, sans-serif" font-size="13" fill="#84cc16">demonstração com 11 comandos no quintal seguro (simulação local)</text>
+<text x="36" y="117" font-family="Verdana, sans-serif" font-size="14" fill="#d9f99d">cat</text>
+<rect x="220" y="100" width="520" height="22" rx="11" fill="#a3e635"/>
+<text x="752" y="116" font-family="Verdana, sans-serif" font-size="13" fill="#ecfccb">3x</text>
+<text x="36" y="153" font-family="Verdana, sans-serif" font-size="14" fill="#d9f99d">cd</text>
+<rect x="220" y="136" width="347" height="22" rx="11" fill="#a3e635"/>
+<text x="579" y="152" font-family="Verdana, sans-serif" font-size="13" fill="#ecfccb">2x</text>
+<text x="36" y="189" font-family="Verdana, sans-serif" font-size="14" fill="#d9f99d">echo</text>
+<rect x="220" y="172" width="173" height="22" rx="11" fill="#a3e635"/>
+<text x="405" y="188" font-family="Verdana, sans-serif" font-size="13" fill="#ecfccb">1x</text>
+<text x="36" y="225" font-family="Verdana, sans-serif" font-size="14" fill="#d9f99d">grep</text>
+<rect x="220" y="208" width="173" height="22" rx="11" fill="#a3e635"/>
+<text x="405" y="224" font-family="Verdana, sans-serif" font-size="13" fill="#ecfccb">1x</text>
+<text x="36" y="261" font-family="Verdana, sans-serif" font-size="14" fill="#d9f99d">ls</text>
+<rect x="220" y="244" width="173" height="22" rx="11" fill="#a3e635"/>
+<text x="405" y="260" font-family="Verdana, sans-serif" font-size="13" fill="#ecfccb">1x</text>
+<text x="36" y="297" font-family="Verdana, sans-serif" font-size="14" fill="#d9f99d">mkdir</text>
+<rect x="220" y="280" width="173" height="22" rx="11" fill="#a3e635"/>
+<text x="405" y="296" font-family="Verdana, sans-serif" font-size="13" fill="#ecfccb">1x</text>
+<text x="36" y="333" font-family="Verdana, sans-serif" font-size="14" fill="#d9f99d">pwd</text>
+<rect x="220" y="316" width="173" height="22" rx="11" fill="#a3e635"/>
+<text x="405" y="332" font-family="Verdana, sans-serif" font-size="13" fill="#ecfccb">1x</text>
+<text x="36" y="369" font-family="Verdana, sans-serif" font-size="14" fill="#d9f99d">tree</text>
+<rect x="220" y="352" width="173" height="22" rx="11" fill="#a3e635"/>
+<text x="405" y="368" font-family="Verdana, sans-serif" font-size="13" fill="#ecfccb">1x</text>
+<text x="36" y="405" font-family="Verdana, sans-serif" font-size="14" fill="#d9f99d">| (cano)</text>
+<rect x="220" y="388" width="173" height="22" rx="11" fill="#a3e635"/>
+<text x="405" y="404" font-family="Verdana, sans-serif" font-size="13" fill="#ecfccb">1x</text>
+<text x="36" y="458" font-family="Verdana, sans-serif" font-size="12" fill="#4d7c0f">pwd onde estou · ls olhar · cd entrar · cat ler · echo escrever · grep procurar</text>
+</svg>
